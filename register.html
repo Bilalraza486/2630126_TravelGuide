@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<header>
+<h1>Computer Society -Register</h1>
+</header>
+<body>
+<form action="register.html" method="get">
+    <label for="img">Profile Picture</label>
+    <input type="file" accept="/img*">
+    <br><br>
+    <label for="about">About</label>
+    <textarea id="about" name="about" row="4" col="40" maxlength="200"></textarea>
+    <br><br>
+    <legend>Personal Details</legend>
+    <fieldset>
+    <label for="full name">full name:</label>
+    <input type="text" id="full name" name="full name" required placeholder="John wick">
+    <br><br>
+    <label for="email">email:</label>
+    <input type="email" id="email" name="email" required placeholder="name@example.com">
+    <br><br>
+    <label for="password">password :</label>
+    <input type="password" id="password" required minlength="8">
+    <br><br>
+    <label for="phone">phone :</label>
+    <input type="tel" id="phone" placeholder="03000012365">
+    <br><br>
+    <label for="website">Website(optiional) :</label>
+    <input type="url" id="website" placeholder="https://">
+    <br><br>
+    <label for="smester">smester :</label>
+    <input type="number" id="smester" min="1" max="8">
+    <br><br>
+    <label for="date">Date:</label>
+    <input type="date" id="date">
+    <br><br>
+    </fieldset>
+    
+    <label for="color">Favrouite Colour:</label>
+    <input type="color" id="color" value="#1f3a5f">
+    <br><br>
+    <label for="exp">Experiance Level:</label>
+    <input type="range" min="1" max="10" value="5">
+    <br><br>
+    <legend>Preferences</legend>
+    <fieldset>
+    <input type="radio" id="m" name="gender" value="male" checked><label for="m">MALE</label>
+    <input type="radio" id="f" name="gender" value="female"><label for="f">FEMALE</label>
+    <br><br>
+    <select id="dpt" name="dept" multiple>
+        <option value="cs">Computer Science</option>
+        <option value="se" selected>Software Engineering</option>
+        <option value="ee">Electrical Engineering</option>
+        <option value="cys">Cyber Security</option>
+    </select>
+    <br><br>
+    <input type="checkbox" id="web" name="intrest" value="web">
+    <label for="web">web</label>
+    <input type="checkbox" id="web" name="intrest" value="Ai">
+    <label for="Ai">Ai</label>
+    <input type="checkbox" id="web" name="intrest" value="net">
+    <label for="net">Networking</label>
+    <input type="checkbox" id="web" name="intrest" value="game">
+    <label for="game">Gaming</label>
+    </fieldset>
+    <br><br>
+
+    
+    <button type="submit">Register</button>
+    <button type="reset">Clear</button>
+    <br>
+
+</body>
+    
+
+</form>
+</html>
+
+<!--Question 3 -->
+<!--Ans:- it shows the full+name -->
+
+<!--Question 4-->
+<!--Method="get is used to retrive the data while post is used to update the data"-->
+
+<!--Question 5-->
+<!--Ans:- the coulour shows the picker to pick the colour freely , 
+Password doesn't show generally but we can see password by clicking on eye option-->
+
+<!--Question 6-->
+<!--Ans:- abc can not be typed and writing 12 doesn't show anything instead it procced-->
+
+<!--Question 7-->
+<!--Ans:- Radio button can not be selected both at the same time while
+check box can be selected more than one at a same time-->
+
+<!--Question 8-->
+<!--Ans:- Clear button erase the filled data, input tag is used to receive the input from user
+while button is used to perform certain Action-->
+
+<!--Question 9-->
+<!--Ans:- Multiple selection gives chance to select more than one option at a time-->
+
