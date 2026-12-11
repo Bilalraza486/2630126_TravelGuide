@@ -1,0 +1,309 @@
+/* Theme Colours (Skardu Glacier & Mountain Theme):
+   Primary: #1b4965 (Deep Mountain Blue)
+   Secondary: #62b6cb (Glacier Lake Blue)
+   Background: #f4f9fb (Crisp Snow Tint)
+*/
+
+/* 1. Universal selector reset */
+* {
+    box-sizing: border-box;
+}
+
+/* 2. Body styling */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px; /* px unit used for base text size */
+    line-height: 1.6;
+    background-color: #f4f9fb;
+    color: #1d2d35;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header & Navigation */
+header {
+    background-color: #1b4965;
+    color: #ffffff;
+    padding: 1.5rem; /* rem unit used for header padding */
+    text-align: center;
+}
+
+/* 3. Grouped heading selector + separate sizes + text-transform/letter-spacing */
+h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-size: 1.6rem;
+    color: #1b4965;
+    border-bottom: 2px solid #62b6cb;
+    padding-bottom: 0.3em; /* em unit used relative to heading font size */
+}
+
+h3 {
+    font-size: 1.25rem;
+    color: #1b4965;
+}
+
+/* 4. ID selector */
+#site-title {
+    margin-bottom: 0.5rem;
+}
+
+/* 6. Descendant selector 1: navigation links */
+header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+/* 7. Pseudo-class: a:hover */
+header nav a:hover,
+a:hover {
+    background-color: #62b6cb;
+    color: #0b2536;
+}
+
+/* Hero figure */
+#hero-banner {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 15px;
+    text-align: center;
+}
+
+#hero-banner figcaption {
+    font-style: italic;
+    margin-top: 8px;
+    color: #4a606a;
+}
+
+/* 10. Flex container with gap, main wider than aside, centered page */
+.content-wrapper {
+    display: flex;
+    gap: 24px;
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+main {
+    flex: 3; /* Takes 75% of available flex space */
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); /* rgba() colour */
+}
+
+aside {
+    flex: 1; /* Takes 25% of available flex space */
+    background-color: #e3f2f7;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #bee3f0;
+    align-self: flex-start;
+}
+
+/* 6. Descendant selector 2: aside definition terms */
+aside dt {
+    font-weight: bold;
+    color: #1b4965;
+    margin-top: 12px;
+}
+
+aside dd {
+    margin-left: 0;
+    margin-bottom: 8px;
+}
+
+/* 5. Card class for attraction articles */
+.card {
+    padding: 18px;
+    border: 1px solid #cce3ec;
+    border-radius: 8px;
+    margin: 18px 0;
+    background-color: #fafdff;
+    box-shadow: 0 3px 6px rgba(27, 73, 101, 0.12);
+}
+
+/* 13. Images never overflow + rounded corners */
+img {
+    max-width: 100%; /* % unit used so images scale inside containers */
+    height: auto;
+    display: block;
+    margin: 10px 0;
+}
+
+.card img,
+#hero-banner img {
+    border-radius: 8px;
+}
+
+/* Details / FAQ styling */
+details {
+    background-color: #f4f9fb;
+    border: 1px solid #cce3ec;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+}
+
+summary {
+    font-weight: bold;
+    cursor: pointer;
+    color: #1b4965;
+}
+
+/* 8. Table design */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+caption {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #1b4965;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+th, td {
+    border: 1px solid #b8d4e0;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+thead th {
+    background-color: #1b4965;
+    color: #ffffff;
+}
+
+tfoot th, tfoot td {
+    background-color: #d9edf5;
+    font-weight: bold;
+}
+
+/* 7. Pseudo-class: striped table rows */
+tbody tr:nth-child(even) {
+    background-color: #eef7fa;
+}
+
+/* 9. Form design */
+fieldset {
+    border: 1px solid #b8d4e0;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    color: #1b4965;
+    padding: 0 8px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+input[type="range"],
+select,
+textarea {
+    width: 100%;
+    max-width: 450px;
+    padding: 8px 10px;
+    margin-top: 4px;
+    border: 1px solid #9ec5d6;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 6px;
+}
+
+/* 7. Pseudo-class: input focus */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #1b4965;
+    background-color: #eef8fc;
+}
+
+button {
+    background-color: #1b4965;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+button:hover {
+    background-color: #62b6cb;
+    color: #0b2536;
+}
+
+/* Footer */
+footer {
+    background-color: #1b4965;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: #bee9e8;
+}
+
+/* 14. Media query for screens up to 700px */
+@media (max-width: 700px) {
+    .content-wrapper {
+        flex-direction: column;
+    }
+
+    header nav a {
+        display: block;
+        margin: 6px 0;
+    }
+}
+
+/* 15. Specificity proof: three conflicting rules for the footer copyright paragraph */
+footer p {
+    color: #d0e8f2;
+}
+
+.copyright-text {
+    color: #ffd166;
+}
+
+#final-copy {
+    color: #ffffff;
+}
+/* Specificity explanation: The #final-copy ID selector wins (color: #ffffff) because an ID selector (specificity 1,0,0) has higher specificity than a class selector (0,1,0) or an element/descendant selector (0,0,2). */
