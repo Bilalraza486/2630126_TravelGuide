@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Planner - Skardu Travel Guide</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+    <header>
+        <h1 id="site-title">Explore Pakistan: Skardu</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="visit.html">Visitor Info</a>
+            <a href="plan.html">Trip Planner</a>
+        </nav>
+    </header>
+
+    <div class="content-wrapper">
+        <main>
+            <h2>Plan Your Skardu Trip</h2>
+            <p>Fill out the form below to send us your travel details and preferences. Our local guides will help arrange your tour.</p>
+
+           <form action="#" method="post">
+
+                
+                <fieldset>
+                    <legend>Traveller Details</legend>
+
+                    <label for="fullname">Full name:</label>
+                    <input type="text" id="fullname" name="fullname" required placeholder="e.g. Bilal Ahmed" autofocus>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="name@example.com">
+
+                    <label for="mobile">Mobile number:</label>
+                    <input type="tel" id="mobile" name="mobile" pattern="03[0-9]{9}" title="11 digits starting with 03 (for example 03001234567)" placeholder="03001234567">
+
+                    <label for="city">Departure city:</label>
+                    <input type="text" id="city" name="city" list="cities" placeholder="Choose or type a city">
+                    <datalist id="cities">
+                        <option value="Islamabad">
+                        <option value="Lahore">
+                        <option value="Karachi">
+                        <option value="Rawalpindi">
+                        <option value="Peshawar">
+                        <option value="Gilgit">
+                    </datalist>
+
+                    <label for="travellers">Travellers:</label>
+                    <input type="number" id="travellers" name="travellers" min="1" max="12" value="1">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Trip Preferences</legend>
+
+                    <label for="arrival-date">Arrival date:</label>
+                    <input type="date" id="arrival-date" name="arrival_date" required min="2026-12-11">
+
+                    <label for="arrival-time">Arrival time:</label>
+                    <input type="time" id="arrival-time" name="arrival_time">
+
+                    <p>Trip type:</p>
+                    <label for="trip-solo">
+                        <input type="radio" id="trip-solo" name="trip_type" value="solo" checked> Solo
+                    </label>
+                    <label for="trip-family">
+                        <input type="radio" id="trip-family" name="trip_type" value="family"> Family
+                    </label>
+                    <label for="trip-friends">
+                        <input type="radio" id="trip-friends" name="trip_type" value="friends"> Friends
+                    </label>
+
+                    <label for="transport">Transport:</label>
+                    <select id="transport" name="transport">
+                        <optgroup label="By air or rail">
+                            <option value="direct-flight" selected>Direct Flight to Skardu</option>
+                            <option value="train-islamabad">Train to Islamabad + Road</option>
+                        </optgroup>
+                        <optgroup label="By road">
+                            <option value="private-car">Private 4x4 Jeep / Car</option>
+                            <option value="tourist-coaster">Shared Tourist Coaster</option>
+                        </optgroup>
+                    </select>
+
+                    <p>Activities:</p>
+                    <label for="act-photo">
+                        <input type="checkbox" id="act-photo" name="activities" value="photography"> Photography
+                    </label>
+                    <label for="act-hiking">
+                        <input type="checkbox" id="act-hiking" name="activities" value="hiking"> Hiking
+                    </label>
+                    <label for="act-food">
+                        <input type="checkbox" id="act-food" name="activities" value="food-tour"> Food tour
+                    </label>
+                    <label for="act-history">
+                        <input type="checkbox" id="act-history" name="activities" value="history-walk"> History walk
+                    </label>
+
+                    <label for="budget">Budget per person (5,000 to 100,000 PKR):</label>
+                    <input type="range" id="budget" name="budget" min="5000" max="100000" step="5000" value="30000">
+
+                    <label for="requests">Special requests:</label>
+                    <textarea id="requests" name="requests" rows="4" cols="40" maxlength="250" placeholder="Write any hotel or dietary requests here..."></textarea>
+
+                    <label for="agree">
+                        <input type="checkbox" id="agree" name="agree" required> I agree to be contacted
+                    </label>
+                </fieldset>
+
+                <button type="submit">Send Plan</button>
+                <button type="reset">Clear</button>
+            </form>
+        </main>
+
+        <aside>
+            <h2>Booking Tips</h2>
+            <dl>
+                <dt>Group Discounts</dt>
+                <dd>Groups of 6 or more get lower per-person jeep rates.</dd>
+
+                <dt>Early Booking</dt>
+                <dd>Book at least 2 weeks before summer holidays.</dd>
+
+                <dt>Custom Tours</dt>
+                <dd>Include Deosai and Shigar in a 4-day trip.</dd>
+            </dl>
+        </aside>
+    </div>
+
+    <footer>
+        <address>
+            Email us: <a href="mailto:bilal.skarduguide@example.com">bilal.skarduguide@example.com</a>
+        </address>
+        <p>Image Credits: Photos by <a href="https://pixabay.com" target="_blank" rel="noopener noreferrer">Rizwan Saeed</a>, <a href="https://pixabay.com" target="_blank" rel="noopener noreferrer">Abdullah_Shakoor</a>, <a href="https://pixabay.com" target="_blank" rel="noopener noreferrer">Dirk</a>, <a href="https://pixabay.com" target="_blank" rel="noopener noreferrer">Abbas Khan</a>, and <a href="https://pixabay.com" target="_blank" rel="noopener noreferrer">ideativas-tlm</a> from <a href="https://pixabay.com" target="_blank" rel="noopener noreferrer">Pixabay</a>.</p>
+        <p id="final-copy" class="copyright-text">&copy; <time datetime="2026">2026</time> Explore Pakistan | Roll No: 2630126</p>
+        <p><a href="#top">Back to top</a></p>
+    </footer>
+
+</body>
+</html>
